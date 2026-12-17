@@ -9,6 +9,10 @@ I'm [Ahmed H. Ismail](https://github.com/a-h-i), and this is my company: softwar
 
 My projects stay under my personal account.
 
+## Sponsor
+
+Sponsorship pays for my time on autark8s and my other open source projects: [github.com/sponsors/amarelo-performativo](https://github.com/sponsors/amarelo-performativo).
+
 ## Work with me
 
 Platform foundations, security reviews and production readiness reviews: [ahm3dhisham.com/services](https://ahm3dhisham.com/services).
