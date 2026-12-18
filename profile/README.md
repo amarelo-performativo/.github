@@ -1,4 +1,9 @@
-# Amarelo Performativo
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amarelo-performativo/.github/main/brand/lockup-dark.svg">
+    <img src="https://raw.githubusercontent.com/amarelo-performativo/.github/main/brand/lockup-light.svg" alt="Amarelo Performativo" height="48">
+  </picture>
+</h1>
 
 I'm [Ahmed H. Ismail](https://github.com/a-h-i), and this is my company: software development and IT consulting, from Porto, Portugal.
 
